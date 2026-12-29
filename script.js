@@ -1,5 +1,5 @@
 
-const API_URL = "https://studyspace-backend-yvmr.onrender.com";
+const API_URL = "https://studyspace-backend-yvmr.onrender.com/tasks";
 
 const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
